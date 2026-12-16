@@ -1,0 +1,16 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch server.ts",
+    "build": "bun build server.ts --outdir dist --target bun",
+    "start": "bun run dist/server.js",
+    "lint": "echo \"api: lint (no eslint configured yet)\"",
+    "format": "echo \"api: format (no formatter configured yet)\"",
+    "test": "echo \"api: no tests yet\"",
+    "test:integration": "echo \"api: no integration tests yet\"",
+    "test:e2e": "echo \"api: no e2e tests yet\""
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  /* FitNutri brand palette */
+  --dark-walnut: #582f0e;
+  --saddle-brown: #7f4f24;
+  --toffee-brown: #936639;
+  --camel: #a68a64;
+  --khaki-beige: #b6ad90;
+  --dry-sage: #c2c5aa;
+  --dry-sage-2: #a4ac86;
+  --dusty-olive: #656d4a;
+  --ebony: #414833;
+  --charcoal-brown: #333d29;
+
+  --bg: #f7f6f1;
+  --bg-surface: #ffffff;
+  --text: #333d29;
+  --text-muted: #656d4a;
+  --text-on-brand: #f7f6f1;
+  --border: #c2c5aa;
+  --accent: #7f4f24;
+  --accent-hover: #582f0e;
+  --accent-soft: #b6ad90;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--dry-sage);
+  color: var(--charcoal-brown);
+}
