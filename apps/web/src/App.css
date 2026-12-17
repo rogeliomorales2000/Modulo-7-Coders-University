@@ -63,7 +63,11 @@
 }
 
 .hero-card {
-  background: linear-gradient(135deg, var(--ebony) 0%, var(--saddle-brown) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--ebony) 0%,
+    var(--saddle-brown) 100%
+  );
   color: #f7f6f1;
   padding: 40px;
   border-radius: 16px;
@@ -240,4 +244,98 @@
   .status-card {
     flex-direction: column;
   }
+}
+.auth-page {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0 8px;
+}
+.auth-card {
+  width: min(480px, 100%);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(51, 61, 41, 0.06);
+}
+.auth-card h2 {
+  margin: 10px 0 6px;
+  color: var(--charcoal-brown);
+  font-size: 1.6rem;
+}
+.auth-subtitle {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--charcoal-brown);
+}
+.form-group input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--khaki-beige);
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+.form-group input:focus {
+  outline: 2px solid var(--dry-sage-2);
+  border-color: var(--dusty-olive);
+}
+.form-group small {
+  color: var(--text-muted);
+}
+.form-error {
+  color: #9b2c2c;
+  margin: 8px 0;
+  font-size: 0.92rem;
+}
+.form-success {
+  color: var(--dusty-olive);
+  margin: 8px 0;
+  font-size: 0.92rem;
+}
+.auth-submit {
+  width: 100%;
+  margin-top: 8px;
+}
+.auth-links {
+  margin: 14px 0 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+.auth-links a {
+  color: var(--saddle-brown);
+  font-weight: 600;
+}
+.btn-secondary {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--khaki-beige);
+  background: transparent;
+  color: #f7f6f1;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.auth-card .btn-secondary {
+  color: var(--saddle-brown);
+}
+.auth-card .btn-secondary:hover {
+  background: #f7f6f1;
+  color: var(--dark-walnut);
 }
