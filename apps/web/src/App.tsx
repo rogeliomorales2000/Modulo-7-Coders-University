@@ -1,7 +1,7 @@
-import logo from './assets/logo.jpeg'
-import './App.css'
+import logo from "./assets/logo.jpeg"
+import "./App.css"
 
-const API_BASE_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3002'
+const API_BASE_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3002"
 
 function App() {
   return (
@@ -61,15 +61,8 @@ function App() {
           </article>
         </section>
 
-        <section className="status-card" aria-label="Status da base">
-          <div>
-            <h3>Status da base</h3>
-            <p>API hello world disponível e UI renderizando com a identidade FitNutri.</p>
-          </div>
-          <div className="status-meta">
-            <span>Web: <strong>ok</strong></span>
-            <span>API: <strong>{API_BASE_URL}</strong></span>
-          </div>
+        <section className="auth-container" style={{ display: "none" }}>
+          {/* Auth pages will be rendered here */}
         </section>
       </main>
 
